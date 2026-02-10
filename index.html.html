@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Порядок и сроки проведения налоговой проверки (НК РК)</title>
+<style>
+/* Theme Variables */
+:root {
+  --font-family-display: Arial, sans-serif;
+  --font-weight-display: 600;
+  --font-family-content: Arial, sans-serif;
+  --font-weight-content: 400;
+  --font-size-content: 16px;
+  --line-height-content: 1.4;
+}
+
+/* SILVER & GOLD THEME */
+body.theme-dark {
+  --color-bg-base: #c0c0c0;
+  --color-bg-elevated: #e8e8e8;
+  --color-bg-surface: #f5f5f5;
+  --color-bg-muted: #d4d4d4;
+  --color-text-primary: #d4af37;
+  --color-text-secondary: #b8860b;
+  --color-text-muted: #daa520;
+  --color-text-accent: #ffd700;
+  --color-primary: #d4af37;
+  --color-primary-foreground: #2c2c2c;
+}
+
+/* Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family-content);
+  font-weight: var(--font-weight-content);
+  font-size: var(--font-size-content);
+  line-height: var(--line-height-content);
+  overflow-x: hidden;
+}
+
+/* Slide Container */
+.slide {
+  width: 960px;
+  height: 540px;
+  margin: 0 auto 20px;
+  display: flex;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Layout Utilities */
+.row { flex-direction: row; }
+.col { flex-direction: column; }
+.center {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.space-between { justify-content: space-between; }
+.items-center { align-items: center; }
+.items-start { align-items: flex-start; }
+.items-end { align-items: flex-end; }
+.fill-width { flex: 1; }
+.fill-height { flex: 1; display: flex; flex-direction: column; }
+
+/* Spacing */
+.gap-sm { gap: 0.5rem; }
+.gap-md { gap: 1rem; }
+.gap-lg { gap: 1.5rem; }
+.gap-xl { gap: 2rem; }
+.gap-2xl { gap: 3rem; }
+
+.p-4 { padding: 1rem; }
+.p-6 { padding: 1.5rem; }
+.p-8 { padding: 2rem; }
+.p-12 { padding: 3rem; }
+.p-16 { padding: 4rem; }
+
+.mb-2 { margin-bottom: 0.5rem; }
+.mb-4 { margin-bottom: 1rem; }
+.mb-6 { margin-bottom: 1.5rem; }
+.mb-8 { margin-bottom: 2rem; }
+.mb-12 { margin-bottom: 3rem; }
+
+.mt-2 { margin-top: 0.5rem; }
+.mt-4 { margin-top: 1rem; }
+.mt-6 { margin-top: 1.5rem; }
+.mt-8 { margin-top: 2rem; }
+.mt-12 { margin-top: 3rem; }
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-family-display);
+  font-weight: var(--font-weight-display);
+  line-height: 1.2;
+  margin: 0;
+}
+
+h1 { font-size: 3rem; }
+h2 { font-size: 2.25rem; }
+h3 { font-size: 1.75rem; }
+h4 { font-size: 1.5rem; }
+h5 { font-size: 1.25rem; }
+h6 { font-size: 1rem; }
+
+.text-6xl { font-size: 4.5rem; }
+.text-5xl { font-size: 3.75rem; }
+.text-4xl { font-size: 3rem; }
+.text-3xl { font-size: 2.5rem; }
+.text-2xl { font-size: 2rem; }
+.text-xl { font-size: 1.75rem; }
+.text-lg { font-size: 1.5rem; }
+.text-base { font-size: 1.25rem; }
+.text-sm { font-size: 1.125rem; }
+.text-xs { font-size: 1rem; }
+
+.font-bold { font-weight: 700; }
+.font-semibold { font-weight: 600; }
+.font-medium { font-weight: 500; }
+.font-normal { font-weight: 400; }
+
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+
+.opacity-90 { opacity: 0.9; }
+.opacity-80 { opacity: 0.8; }
+.opacity-70 { opacity: 0.7; }
+.opacity-60 { opacity: 0.6; }
+
+/* Lists */
+ul, ol {
+  margin-left: 2rem;
+  line-height: 2;
+}
+
+ul li { list-style: disc; }
+ol li { list-style: decimal; }
+
+li { margin-bottom: 0.75rem; }
+li:last-child { margin-bottom: 0; }
+
+/* Card Styles */
+.card-rect {
+  padding: 2rem;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Image styles */
+.bg-image {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.3;
+  z-index: 0;
+}
+
+.content-layer {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+}
+</style>
+</head>
+<body class="theme-dark">
+
+<!-- Slide 1: Title -->
+<section class="slide p-16 col center" style="background: linear-gradient(135deg, #2d3748 0%, #1a202c 100%);">
+  <h1 class="text-5xl mb-4" style="color: #ffd700;">Порядок и сроки проведения налоговой проверки</h1>
+  <p class="text-2xl" style="color: #ffd700; font-weight: 600;">Статьи 162-171 Налогового Кодекса РК</p>
+  <p class="text-base mt-8" style="color: #e2e8f0; font-weight: 600;">Выполнили: Алиев Раимжан и Абдигапиров Самандар</p>
+  <p class="text-sm mt-2" style="color: #cbd5e0;">Налоговое право • 2026</p>
+</section>
+
+<!-- Slide 2: Начало проверки -->
+<section class="slide p-16 col center" style="background: linear-gradient(135deg, #4a5568 0%, #2d3748 100%);">
+  <h2 class="mb-6" style="color: #ffd700;">Начало налоговой проверки (ст. 162)</h2>
+  <div class="fill-height">
+    <ul class="text-lg" style="color: #e0e0e0; font-weight: 500; text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">
+      <li>Дата начала — вручение предписания налогоплательщику под роспись</li>
+      <li>Предписание вручается в течение 3 рабочих дней после выписки</li>
+      <li>При отказе составляется акт с видеофиксацией и понятыми</li>
+      <li>Отказ не отменяет проверку, но означает недопуск</li>
+    </ul>
+  </div>
+  </div>
+</section>
+
+<!-- Slide 3: Отказ от предписания -->
+<section class="slide p-16 col center" style="background: linear-gradient(135deg, #2d3748 0%, #1a202c 100%);">
+  <h2 class="mb-6" style="color: #ffd700;">Последствия отказа от предписания</h2>
+  <div class="fill-height">
+    <ul class="text-lg" style="color: #e0e0e0; font-weight: 500; text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">
+      <li>Дата начала проверки — день составления акта об отказе</li>
+      <li>Обжалование предписания не приостанавливает проверку</li>
+      <li>Прекращение по заявлению НП невозможно во время проверки</li>
+      <li>Прекращение по УПК также не допускается</li>
+    </ul>
+  </div>
+  </div>
+</section>
+
+<!-- Slide 4: Базовые сроки -->
+<section class="slide p-16 col center" style="background: linear-gradient(135deg, #4a5568 0%, #2d3748 100%);">
+  <h2 class="mb-6" style="color: #ffd700;">Базовые сроки проверки (ст. 163)</h2>
+  <div class="fill-height">
+    <p class="text-lg mb-4" style="color: #ffffff; font-weight: 600; text-shadow: 2px 2px 6px rgba(0,0,0,0.9);">Основной срок — 30 рабочих дней с даты вручения предписания</p>
+    <ul class="text-lg" style="color: #e0e0e0; font-weight: 500; text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">
+      <li>Хронометражное обследование — строго 30 рабочих дней</li>
+      <li>Продление и приостановка не применяются к хронометражу</li>
+      <li>Возможно проведение в ночное время и выходные</li>
+    </ul>
+  </div>
+  </div>
+</section>
+
+<!-- Slide 5: Продление для малого бизнеса -->
+<section class="slide p-16 col center" style="background: linear-gradient(135deg, #2d3748 0%, #1a202c 100%);">
+  <h2 class="mb-6" style="color: #ffd700;">Продление для ИП и малых юрлиц</h2>
+  <div class="fill-height">
+    <ul class="text-lg" style="color: #e0e0e0; font-weight: 500; text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">
+      <li>Без структурных подразделений, до 1 места в РК</li>
+      <li>Налоговый орган может продлить до 40 рабочих дней</li>
+      <li>Вышестоящий орган — до 50 рабочих дней</li>
+      <li>Уполномоченный орган — до 50 рабочих дней</li>
+    </ul>
+  </div>
+  </div>
+</section>
+
+<!-- Slide 6: Продление для крупных -->
+<section class="slide p-16 col center" style="background: linear-gradient(135deg, #4a5568 0%, #2d3748 100%);">
+  <h2 class="mb-6" style="color: #ffd700;">Продление для крупных юрлиц</h2>
+  <div class="fill-height">
+    <ul class="text-lg" style="color: #e0e0e0; font-weight: 500; text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">
+      <li>С филиалами или более 1 места нахождения в РК</li>
+      <li>Налоговый орган — до 65 рабочих дней</li>
+      <li>Вышестоящий/уполномоченный — до 160 рабочих дней</li>
+      <li>Максимум 180 календарных дней (искл. крупный бизнес)</li>
+    </ul>
+  </div>
+  </div>
+</section>
+
+<!-- Slide 7: Налоговый мониторинг -->
+<section class="slide p-16 col center" style="background: linear-gradient(135deg, #2d3748 0%, #1a202c 100%);">
+  <h2 class="mb-6" style="color: #ffd700;">Сроки для налогового мониторинга</h2>
+  <div class="fill-height">
+    <ul class="text-lg" style="color: #e0e0e0; font-weight: 500; text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">
+      <li>Налогоплательщики, состоящие на налоговом мониторинге</li>
+      <li>Налоговый орган — до 75 рабочих дней</li>
+      <li>Вышестоящий/уполномоченный — до 180 рабочих дней</li>
+      <li>Приостановление срока не включается в срок проверки</li>
+    </ul>
+  </div>
+  </div>
+</section>
+
+<!-- Slide 8: Приостановка проверки -->
+<section class="slide p-16 col center" style="background: linear-gradient(135deg, #4a5568 0%, #2d3748 100%);">
+  <h2 class="mb-6" style="color: #ffd700;">Основания приостановки срока</h2>
+  <div class="fill-height">
+    <ul class="text-lg" style="color: #e0e0e0; font-weight: 500; text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">
+      <li>Вручение требования о документах и ожидание представления</li>
+      <li>Запросы в налоговые органы, госорганы, банки</li>
+      <li>Международные запросы о предоставлении информации</li>
+      <li>Рассмотрение возражений на предварительный акт</li>
+    </ul>
+  </div>
+  </div>
+</section>
+
+<!-- Slide 9: Когда приостановка не включается -->
+<section class="slide p-16 col center" style="background: linear-gradient(135deg, #2d3748 0%, #1a202c 100%);">
+    <h2 class="mb-6" style="color: #ffd700;">Когда приостановка не включается в срок</h2>
+    <div class="fill-height">
+      <ul class="text-lg" style="color: #e0e0e0; font-weight: 500; text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">
+        <li>Налоговый мониторинг</li>
+        <li>Ликвидация, прекращение деятельности ИП</li>
+        <li>Трансфертное ценообразование, возврат НДС</li>
+        <li>Проверки по основаниям УПК</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Slide 10: Извещение о приостановке -->
+<section class="slide p-16 col center" style="background: linear-gradient(135deg, #4a5568 0%, #2d3748 100%);">
+  <h2 class="mb-6" style="color: #ffd700;">Извещение о приостановке</h2>
+  <div class="fill-height">
+    <ul class="text-lg" style="color: #e0e0e0; font-weight: 500; text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">
+      <li>Представляется в течение 3 рабочих дней</li>
+      <li>Электронно через веб-портал (если зарегистрирован)</li>
+      <li>Лично под роспись или заказным письмом</li>
+      <li>Считается врученным с момента ознакомления в кабинете</li>
+    </ul>
+  </div>
+  </div>
+</section>
+
+<!-- Slide 11: Требование о документах -->
+<section class="slide p-16 col center" style="background: linear-gradient(135deg, #2d3748 0%, #1a202c 100%);">
+  <h2 class="mb-6" style="color: #ffd700;">Требование о документах (ст. 164)</h2>
+  <div class="fill-height">
+    <ul class="text-lg" style="color: #e0e0e0; font-weight: 500; text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">
+      <li>Вручается при предписании или во время проверки</li>
+      <li>Максимум 2 раза за проверку (кроме среднего/крупного)</li>
+      <li>Срок исполнения — 10 рабочих дней</li>
+      <li>Продление до 30 дней по ходатайству НП</li>
+    </ul>
+  </div>
+  </div>
+</section>
+
+<!-- Slide 12: Хронометражное обследование -->
+<section class="slide p-16 col center" style="background: linear-gradient(135deg, #4a5568 0%, #2d3748 100%);">
+  <h2 class="mb-6" style="color: #ffd700;">Хронометражное обследование (ст. 165)</h2>
+  <div class="fill-height">
+    <ul class="text-lg" style="color: #e0e0e0; font-weight: 500; text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">
+      <li>Проводится в присутствии НП или представителя</li>
+      <li>Обследование объектов налогообложения и инвентаризация</li>
+      <li>Ежедневные хронометражно-наблюдательные карты</li>
+      <li>Сводная таблица по окончании каждого дня</li>
+    </ul>
+  </div>
+  </div>
+</section>
+
+<!-- Slide 13: Возврат НДС -->
+<section class="slide p-16 col center" style="background: linear-gradient(135deg, #2d3748 0%, #1a202c 100%);">
+  <h2 class="mb-6" style="color: #ffd700;">Тематическая проверка по НДС (ст. 166)</h2>
+  <div class="fill-height">
+    <ul class="text-lg" style="color: #e0e0e0; font-weight: 500; text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">
+      <li>При заявлении на возврат НДС по строительству/недропользованию</li>
+      <li>При требовании о возврате суммы превышения НДС</li>
+      <li>Проверка ранее возвращенных сумм НДС</li>
+      <li>Использование системы "Пирамида по поставщикам"</li>
+    </ul>
+  </div>
+  </div>
+</section>
+
+<!-- Slide 14: Блокировка возврата НДС -->
+<section class="slide p-16 col center" style="background: linear-gradient(135deg, #4a5568 0%, #2d3748 100%);">
+  <h2 class="mb-6" style="color: #ffd700;">Основания отказа в возврате НДС</h2>
+  <div class="fill-height">
+    <ul class="text-lg" style="color: #e0e0e0; font-weight: 500; text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">
+      <li>Нет ответов на встречные проверки или поставщик отсутствует</li>
+      <li>Приостановлена выписка электронных счетов-фактур</li>
+      <li>Возбуждено УД по статьям 216, 245 УК РК</li>
+      <li>Не поступает валютная выручка или не подтвержден экспорт</li>
+    </ul>
+  </div>
+  </div>
+</section>
+
+<!-- Slide 15: Доступ к помещениям -->
+<section class="slide p-16 col center" style="background: linear-gradient(135deg, #2d3748 0%, #1a202c 100%);">
+  <h2 class="mb-6" style="color: #ffd700;">Доступ к территории (ст. 168)</h2>
+  <div class="fill-height">
+    <p class="text-lg mb-4" style="color: #ffffff; font-weight: 600; text-shadow: 2px 2px 6px rgba(0,0,0,0.9);">НП обязан обеспечить доступ при предъявлении:</p>
+    <ul class="text-lg" style="color: #e0e0e0; font-weight: 500; text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">
+      <li>Предписания и служебных удостоверений</li>
+      <li>Специальных допусков (если требуются)</li>
+      <li>При отказе составляется акт о недопуске с понятыми</li>
+    </ul>
+  </div>
+  </div>
+</section>
+
+<!-- Slide 16: Предварительный акт -->
+<section class="slide p-16 col center" style="background: linear-gradient(135deg, #4a5568 0%, #2d3748 100%);">
+  <h2 class="mb-6" style="color: #ffd700;">Предварительный акт (ст. 169)</h2>
+  <div class="fill-height">
+    <ul class="text-lg" style="color: #e0e0e0; font-weight: 500; text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">
+      <li>Документ о предварительных результатах проверки</li>
+      <li>Вручается до составления итогового акта</li>
+      <li>НП вправе представить письменное возражение</li>
+      <li>Не составляется при жалобе на уведомление</li>
+    </ul>
+  </div>
+  </div>
+</section>
+
+<!-- Slide 17: Акт проверки -->
+<section class="slide p-16 col center" style="background: linear-gradient(135deg, #2d3748 0%, #1a202c 100%);">
+  <h2 class="mb-6" style="color: #ffd700;">Акт налоговой проверки (ст. 170)</h2>
+  <div class="fill-height">
+    <ul class="text-lg" style="color: #e0e0e0; font-weight: 500; text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">
+      <li>Составляется по завершении проверки</li>
+      <li>Содержит описание нарушений и ссылки на законы</li>
+      <li>Завершением срока считается день вручения акта</li>
+      <li>Вручается электронно или лично под роспись</li>
+    </ul>
+  </div>
+  </div>
+</section>
+
+<!-- Slide 18: Уведомление о результатах -->
+<section class="slide p-16 col center" style="background: linear-gradient(135deg, #4a5568 0%, #2d3748 100%);">
+  <h2 class="mb-6" style="color: #ffd700;">Уведомление о результатах (ст. 171)</h2>
+  <div class="fill-height">
+    <ul class="text-lg" style="color: #e0e0e0; font-weight: 500; text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">
+      <li>Выносится при выявлении нарушений с начислениями</li>
+      <li>Содержит суммы налогов, пеней, уменьшенных убытков</li>
+      <li>Регистрируется под одним номером с актом</li>
+      <li>Вручается электронно через веб-портал или лично</li>
+    </ul>
+  </div>
+  </div>
+</section>
+
+<!-- Slide 19: Продление срока уплаты -->
+<section class="slide p-16 col center" style="background: linear-gradient(135deg, #2d3748 0%, #1a202c 100%);">
+  <h2 class="mb-6" style="color: #ffd700;">Продление срока уплаты</h2>
+  <div class="fill-height">
+    <ul class="text-lg" style="color: #e0e0e0; font-weight: 500; text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">
+      <li>При согласии НП — до 60 рабочих дней по заявлению</li>
+      <li>Уплата равными долями каждые 15 рабочих дней</li>
+      <li>С начислением пеней за каждый день продления</li>
+      <li>Не применяется к акцизу и налогам у источника</li>
+    </ul>
+  </div>
+  </div>
+</section>
+
+<!-- Slide 20: Защита от повторных нарушений -->
+<section class="slide p-16 col center" style="background: linear-gradient(135deg, #4a5568 0%, #2d3748 100%);">
+  <h2 class="mb-6" style="color: #ffd700;">Защита от дублирования нарушений</h2>
+  <div class="fill-height">
+    <p class="text-lg mb-4" style="color: #ffffff; font-weight: 600; text-shadow: 2px 2px 6px rgba(0,0,0,0.9);">Если нарушение не выявлено при предыдущей проверке:</p>
+    <ul class="text-lg" style="color: #e0e0e0; font-weight: 500; text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">
+      <li>За тот же период по тому же вопросу</li>
+      <li>Производство по административному делу не начинается</li>
+      <li>Начатое производство подлежит прекращению</li>
+    </ul>
+  </div>
+  </div>
+</section>
+
+<!-- Slide 21: Исключения из защиты -->
+<section class="slide p-16 col center" style="background: linear-gradient(135deg, #2d3748 0%, #1a202c 100%);">
+  <h2 class="mb-6" style="color: #ffd700;">Исключения из защиты</h2>
+  <div class="fill-height">
+    <ul class="text-lg" style="color: #e0e0e0; font-weight: 500; text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">
+      <li>Уменьшение налога доп. отчетностью за проверенный период</li>
+      <li>Ответы получены после завершения прошлой проверки</li>
+      <li>Документы не представлены на запрос при прошлой проверке</li>
+      <li>Фиктивная выписка СФ после вступления судебного акта в силу</li>
+    </ul>
+  </div>
+  </div>
+</section>
+
+<!-- Slide 22: Thank You -->
+<section class="slide p-16 col center" style="background: linear-gradient(135deg, #4a5568 0%, #2d3748 100%);">
+  <h2 class="text-5xl mb-6" style="color: #ffd700;">Благодарю за внимание!</h2>
+  <p class="text-xl" style="color: #ffd700; font-weight: 600;">Открыт для вопросов по статьям 162-171 НК РК</p>
+</section>
+
+</body>
+</html>
